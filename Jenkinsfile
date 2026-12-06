@@ -10,7 +10,7 @@ pipeline {
     environment {
         MYSQL_ROOT_PASSWORD = credentials('mysql-root-password')
         MYSQL_APP_PASSWORD = credentials('mysql-app-password')
-        COMPOSE_PROJECT_NAME = 'devops-project-two-tier-flask-app'
+        COMPOSE_PROJECT_NAME = 'two-tier-devops-project'
     }
 
     stages {
